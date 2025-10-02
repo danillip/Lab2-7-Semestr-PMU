@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "krasivyi-snimok-travanistyh-holmov-pokrytyh-derev-ami-vozle-gor-v-dolomitah-italia.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
